@@ -1,0 +1,58 @@
+{
+    "variables_numericas_enc": [
+        "CAJAS PLANILLA",
+        "KILOS PLANILLA",
+        "UNIDADES",
+        "KILO NETO",
+        "VALOR",
+        "Cajas Carga Seca",
+        "Cajas carga Fria",
+        "VALOR_LOG",
+        "FLAG_VALOR_BAJO",
+        "FLAG_VALOR_EXTREMO",
+        "TIENE_CARGA_FRIA",
+        "TIENE_CARGA_MIXTA",
+        "PROPORCION_CARGA_FRIA",
+        "MES_PLANILLA",
+        "DIA_SEMANA_PLANILLA",
+        "DIA_MES_PLANILLA",
+        "HORA_PLANILLA",
+        "TIENE_CITA_BIN",
+        "MES_PROMESA_FINAL",
+        "DIA_SEMANA_PROMESA_FINAL",
+        "DIAS_HASTA_PROMESA_FINAL",
+        "DIAS_OPERATIVOS_HASTA_PROMESA_FINAL",
+        "PROMESA_FINAL_VENCIDA",
+        "DIAS_PROMESA_FINAL_VENCIDA",
+        "NUM_INTENTOS_PREVIOS",
+        "TUVO_INTENTO_PREVIO",
+        "DIAS_DESDE_ULTIMO_INTENTO",
+        "KILO_POR_UNIDAD",
+        "VALOR_POR_UNIDAD",
+        "REMESAS_POR_PLANILLA",
+        "DESTINATARIO_FREQ",
+        "DIVISION_FREQ"
+    ],
+    "variables_categoricas_enc": [
+        "CONDUCTOR",
+        "ORIGEN",
+        "CLIENTE",
+        "ZONA",
+        "TIPO VEHICULO",
+        "FRANJA_HORARIA_PLANILLA"
+    ],
+    "variables_frequency_encoding": [
+        "DESTINATARIO",
+        "DIVISION"
+    ],
+    "variables_onehot": [
+        "CONDUCTOR",
+        "CLIENTE",
+        "ORIGEN",
+        "ZONA",
+        "TIPO VEHICULO",
+        "FRANJA_HORARIA_PLANILLA"
+    ],
+    "variable_objetivo": "target",
+    "variable_grupo": "PLANILLA"
+}

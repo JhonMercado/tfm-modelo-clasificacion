@@ -1,0 +1,9 @@
+{
+    "modelo": "LightGBM",
+    "accuracy": 0.9191971023241775,
+    "precision_incumplido": 0.9052099424238169,
+    "recall_incumplido": 0.7630208333333334,
+    "f1_incumplido": 0.8280557518145032,
+    "roc_auc_incumplido": 0.9285234940335,
+    "pr_auc_incumplido": 0.897632992326159
+}
