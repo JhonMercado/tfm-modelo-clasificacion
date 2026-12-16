@@ -16,10 +16,7 @@ Proyecto de Trabajo de Fin de Máster (Master en Inteligencia Artificial) que pr
 │   ├── distribucion_variable_objetivo.png
 │   └── matriz_correlacion.png
 ├── models/lightgbm_final/
-│   ├── pipeline_lightgbm_final.pkl       # Preprocesador + modelo LightGBM
-│   ├── frequency_maps.pkl                # Mapas de Frequency Encoding (solo train)
 │   ├── variables_modelo.json             # Variables numéricas, categóricas y objetivo
-│   ├── feature_names_shap.pkl            # Nombres de las variables transformadas
 │   ├── metricas_test_lightgbm.json       # Métricas finales en prueba
 │   └── plantilla_inferencia.csv          # Cabecera con las 38 columnas de entrada
 ├── data/                                 # No versionado: contiene datos sensibles
@@ -29,7 +26,7 @@ Proyecto de Trabajo de Fin de Máster (Master en Inteligencia Artificial) que pr
 └── requirements.txt
 ```
 
-Los casos reales de validación (`casos_validacion_inferencia.csv` y `resultados_validacion_inferencia.csv`) se conservan **solo en local**; están excluidos por `.gitignore` porque contienen datos sensibles. Para inferencia se usa `plantilla_inferencia.csv`, que define únicamente la estructura de entrada.
+Los casos reales de validación (`casos_validacion_inferencia.csv` y `resultados_validacion_inferencia.csv`) y los artefactos (`pipeline_lightgbm_final.pkl`, `frequency_maps.pkl`, `feature_names_shap.pkl`) se conservan **solo en local**; están excluidos por `.gitignore` para proteger los datos sensibles y evitar la copia del modelo. Para inferencia se usa `plantilla_inferencia.csv`, que define únicamente la estructura de entrada.
 
 ## Datos
 
@@ -71,7 +68,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/modelo_clasificacion.ipynb
 ```
 
-Para inferir sin reentrenar, las celdas finales cargan `pipeline_lightgbm_final.pkl`, aplican los mapas de frecuencia guardados, ordenan las columnas según `variables_modelo.json` y generan predicciones, probabilidad de incumplimiento y explicaciones SHAP locales.
+Para inferir sin reentrenar, las celdas finales cargan desde local `pipeline_lightgbm_final.pkl` y `frequency_maps.pkl` (no versionados), ordenan las columnas según `variables_modelo.json` y generan predicciones, probabilidad de incumplimiento y explicaciones SHAP locales.
 
 ## Reproducibilidad y limitaciones
 
