@@ -20,3 +20,6 @@ __pycache__/
 # Casos reales de inferencia: se conservan en local, no se versionan
 models/lightgbm_final/casos_validacion_inferencia.csv
 models/lightgbm_final/resultados_validacion_inferencia.csv
+
+# Artefactos del modelo: se conservan en local, no se versionan
+models/lightgbm_final/*.pkl
