@@ -1,5 +1,11 @@
-# Datos sensibles
-data/
+# Datos sensibles: se versiona solo la estructura de carpetas, no los archivos
+data/*
+!data/raw/
+!data/processed/
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
 
 # Entorno virtual
 venv/
