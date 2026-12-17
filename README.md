@@ -1,6 +1,6 @@
 # Modelo de clasificación de incumplimiento de entregas — TFM
 
-Proyecto de Trabajo de Fin de Máster (Master en Inteligencia Artificial) que predice el **incumplimiento de entregas** en la operación de última milla en Barranquilla. El ciclo de desarrollo sigue la metodología **CRISP-DM** y termina con un modelo **LightGBM** serializado, explicado con **SHAP** y preparado para integrarse en un flujo agéntico determinista.
+Proyecto de Trabajo de Fin de Máster (Master en Inteligencia Artificial) que predice el **incumplimiento de entregas** en la operación de última milla en Barranquilla. El ciclo de desarrollo sigue la metodología **CRISP-DM** y termina con un modelo **LightGBM** serializado, explicado con **SHAP** y preparado para integrarse en el flujo agéntico determinista del proyecto [Sara](https://github.com/JhonMercado/Sara).
 
 - **Clase objetivo:** `target` = `0` → incumplido (`NO`); `target` = `1` → cumplido (`SI`).
 - **Clase de interés para el negocio:** incumplido (`0`), por ello precisión, recall y F1 se calculan con `pos_label=0`.
@@ -58,6 +58,12 @@ Métricas finales en el conjunto de prueba (`models/lightgbm_final/metricas_test
 | PR-AUC | 0,8976 |
 
 En validación, LightGBM (F1 0,8368) supera a XGBoost regularizado (0,8355) y a la Regresión Logística (0,7851).
+
+## Integración con el TFM: flujo agéntico `Sara`
+
+Los artefactos generados en este proyecto —pipeline LightGBM, mapas de codificación y definición de variables— son consumidos por el repositorio [Sara](https://github.com/JhonMercado/Sara), segunda parte de la implementación práctica del Trabajo de Fin de Máster presentado en UNIR.
+
+Sara implementa un flujo agéntico determinista con cuatro pasos: predicción del riesgo de incumplimiento con el modelo aquí entrenado; explicación local de cada predicción mediante SHAP; conversión de esas explicaciones a lenguaje natural operativo con el modelo Gemini; y envío de un correo de alerta cuando el riesgo supera el umbral definido. Ambos repositorios conforman la parte práctica del TFM.
 
 ## Uso
 
