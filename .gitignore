@@ -23,3 +23,6 @@ models/lightgbm_final/resultados_validacion_inferencia.csv
 
 # Artefactos del modelo: se conservan en local, no se versionan
 models/lightgbm_final/*.pkl
+
+# Notas personales: se conservan en local, no se versionan
+PENDIENTE.md
